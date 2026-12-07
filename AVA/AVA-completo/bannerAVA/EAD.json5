@@ -2,6 +2,14 @@
   "autoplay": true,
   "tempo": 15000,
   "slides": [
+    {
+      "desktop": "https://lh3.googleusercontent.com/d/1zj-bxUcjIddY1jWkkUqQUM6UuS3icziB=s1500-rw",
+      "mobile": "https://lh3.googleusercontent.com/d/1Gekuqqd31ivFK2F8JHioiNWHrwSMu1tf=s1500-rw",
+      "link": "https://youtube.com/live/iM7wO2T960E",
+      "alt": "Banner 1",
+      "inicio": "2026-05-06",
+      "fim": "2026-12-30"
+    },
        {
       "desktop": "https://lh3.googleusercontent.com/d/1YJEvzpws5S6QZh0r48HhbiPE0wo9llt-=s1500-rw",
       "mobile": "https://lh3.googleusercontent.com/d/1Hsxz_dAXfEYPb119VGWb_4RF6tVIffck=s1500-rw",
