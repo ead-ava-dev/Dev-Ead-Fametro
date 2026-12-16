@@ -2,11 +2,20 @@
   "autoplay": true,
   "tempo": 15000,
   "slides": [
+
     {
       "desktop": "https://lh3.googleusercontent.com/d/1s_0k3Jrd5tpy5rCweSExnJHlpQVEeSCi=s1500-rw",
       "mobile": "https://lh3.googleusercontent.com/d/1Jt0HHjDgXnDM9TONRrXxxolso_XXcCJA=s1500-rw",
       "link": "https://ava.fametro.edu.br/mod/page/view.php?id=18400&forceview=1",
       "alt": "Exame Final",
+      "inicio": "2026-05-06",
+      "fim": "2026-12-30"
+    },
+    {
+      "desktop": "https://lh3.googleusercontent.com/d/1KMY5IcURRVtvauG_TqM-BLC8sJSWtdHD=s1500-rw",
+      "mobile": "https://lh3.googleusercontent.com/d/1hqVJG9aV18Ef9Zpfq6MUluWXRQ2Yv_CZ=s1500-rw",
+      "link": "https://ava.fametro.edu.br/course/view.php?id=4359",
+      "alt": "Aluno Campeão",
       "inicio": "2026-05-06",
       "fim": "2026-12-30"
     },
